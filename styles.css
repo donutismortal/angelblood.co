@@ -85,6 +85,9 @@ header {
   margin: 0;
   flex-direction: row;
 }
+.header26{
+  background-color: rgba(130, 27, 66, 0.5);
+}
 
 .logo {
   height: 75px;
@@ -181,6 +184,19 @@ h3 {
   background-color: rgba(0, 0, 0, 0.5);
   text-align: center;
   padding: 10px;
+}
+
+@font-face {
+  font-family: MetalblockTheta;
+  src: url(Fonts/MetalBlockTheta.ttf);
+}
+h4 {
+  font-family: MetalblockTheta;
+    font-weight: 400;
+    font-size: xx-large;
+    padding: 0;
+    margin: 10px;;
+    color: white;
 }
 
 a i{
@@ -291,6 +307,10 @@ a i:hover{
   height: 95%;
   object-fit: scale-down;
 }
+.pop26 {
+  border: 4px solid red;
+  background-color: rgba(130, 27, 66, 0.75);
+}
 
 .closebutton{
   position:fixed;
@@ -309,6 +329,10 @@ button:hover{
   color: white;
   border-color: yellowgreen;
   border-radius: 0;
+}
+.closebutton26:hover{
+  background-color: red;
+  border-color: black;
 }
 
 @media screen and (min-width: 650px){
